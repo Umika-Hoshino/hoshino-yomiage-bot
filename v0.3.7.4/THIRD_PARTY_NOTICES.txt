@@ -1,0 +1,55 @@
+第三者ソフトウェアに関する案内
+================================
+
+この配布ZIPには、第三者ソフトウェア本体やPythonライブラリ本体を同梱していません。
+requirementsファイルは、利用者の環境へ別途インストールする依存関係を示します。
+
+外部ソフトウェア・サービス
+--------------------------
+- AivisSpeech / AivisSpeech Engine
+  AivisSpeech Engine本体はLGPL-3.0で提供されています。
+  使用する音声合成モデルには、モデルごとのライセンスが別途適用されます。
+  https://github.com/Aivis-Project/AivisSpeech-Engine
+
+- Discord
+  Discordのサービス、API、名称、商標等にはDiscord Inc.の規約や方針が適用されます。
+  https://discord.com/developers/docs/
+
+- Python
+  Python Software Foundation License等が適用されます。
+  https://www.python.org/psf/license/
+
+- FFmpeg
+  ライセンスは取得したビルドとビルド設定によって異なります。
+  使用するFFmpeg配布物のライセンス情報を確認してください。
+  https://ffmpeg.org/legal.html
+
+Python依存関係（現行配布版）
+----------------------------
+- discord.py 2.7.1: MIT License
+  https://github.com/Rapptz/discord.py
+- aiohttp: Apache License 2.0（中に含まれるllhttpはMIT License）
+  discord.pyと一緒に入ります。この配布ZIPには同梱していません。
+  https://github.com/aio-libs/aiohttp
+- PyNaCl 1.6.2: Apache License 2.0
+  https://github.com/pyca/pynacl
+- davey 0.1.6: MIT License（パッケージのメタデータの記載による）
+  https://github.com/Snazzah/davey
+- SoundFile: BSD 3-Clause License
+  https://github.com/bastibe/python-soundfile
+- Requests: Apache License 2.0
+  https://github.com/psf/requests
+- NumPy: BSD 3-Clause Licenseを中心とするライセンス
+  配布物に含まれる第三者コンポーネントの追加通知も確認してください。
+  https://github.com/numpy/numpy
+
+requirementsでバージョンを固定していないパッケージは、実際に導入される版が
+将来変わる場合があります。導入された各パッケージのライセンス情報が優先されます。
+
+非公式配布物について
+--------------------
+本Botは、Aivis ProjectおよびDiscord Inc.の公式配布物ではありません。
+Aivis ProjectおよびDiscord Inc.による承認、提携、保証を受けたものでもありません。
+
+AivisSpeechおよびDiscordを含む製品名、サービス名、会社名等は、
+各権利者の商標または登録商標である場合があります。

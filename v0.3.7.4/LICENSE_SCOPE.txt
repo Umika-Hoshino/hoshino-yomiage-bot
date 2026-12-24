@@ -1,0 +1,26 @@
+ライセンスの適用範囲
+========================
+
+1. MIT License
+--------------
+この配布ZIP内のBot本体と、この配布物のために作成した独自文書には、
+LICENSE.txt に記載した MIT License を適用します。
+
+Copyright (c) 2026 Hoshino-Umika
+
+2. CC0 1.0 Universal
+--------------------
+global_replacement.db と GLOBAL_DICTIONARY_SOURCES.csv は CC0 1.0 Universal で提供します。
+詳しくは GLOBAL_DICTIONARY_NOTICE.txt と CC0-1.0.txt を確認してください。
+
+3. 本ライセンスの対象外
+------------------------------
+AivisSpeech、AivisSpeech Engine、音声合成モデル、Discord、Python、FFmpeg、
+discord.py、aiohttp、PyNaCl、davey、SoundFile、Requests、NumPy、およびその他の第三者製品・
+サービス・ライブラリには、それぞれの権利者が定める条件が適用されます。
+
+Webサイトの文章およびデザインは、この配布ZIPには含まれません。
+特記がない限り、Webサイトの文章およびデザインは本MIT Licenseの対象外です。
+
+本Botは、Aivis ProjectおよびDiscord Inc.の公式配布物ではありません。
+Aivis ProjectおよびDiscord Inc.による承認、提携、保証を受けたものでもありません。
